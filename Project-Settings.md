@@ -21,5 +21,5 @@ Custom client configuration values allow you to control what you send without re
 ### Using Client Configuration Settings
 
 **Choose your Client**
-* [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Project-Settings)
+* [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Client-Configuration-Values)
 * JavaScript (coming soon)
