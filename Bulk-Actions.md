@@ -1,1 +1,0 @@
-http://exceptionless.com/bulk-actions-sneak-peak-exceptionless-2-0-video/
