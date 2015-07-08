@@ -1,6 +1,6 @@
 ## Exceptionless UI Documentation
 
 * [[Project Settings|project-settings]]
-* [Filter & Search Tutorial]()
-* [Bulk Action]
+* [Filtering & Searching Tutorial](Filtering-Searching-Tutorial)
+* [Bulk Actions](Bulk-Actions)
 * [Requirements](Requirements)
