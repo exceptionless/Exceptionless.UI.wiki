@@ -22,4 +22,4 @@ Custom client configuration values allow you to control what you send without re
 
 **Choose your Client**
 * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Client-Configuration-Values)
-* JavaScript (coming soon)
+* [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki/Client-Configuration-Values)
